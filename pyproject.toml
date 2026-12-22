@@ -1,0 +1,8 @@
+[project]
+name = "adsrank"
+version = "0.1.0"
+description = "Synthetic-data sketch of history-aware ad ranking with a real-time user state store"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
